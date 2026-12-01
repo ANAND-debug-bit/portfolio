@@ -5,7 +5,7 @@ export default function Footer() {
         <div className="flex items-center gap-6">
           <a href="https://x.com/ATHARV_ANAND_" target="_blank" rel="noreferrer" className="text-sm text-muted hover:text-text-primary transition-colors">Twitter</a>
           <a href="https://www.linkedin.com/in/atharv-anand/" target="_blank" rel="noreferrer" className="text-sm text-muted hover:text-text-primary transition-colors">LinkedIn</a>
-          <a href="https://www.instagram.com/v.a.j.r.a_07/" target="_blank" rel="noreferrer" className="text-sm text-muted hover:text-text-primary transition-colors">Instagram</a>
+          <a href="https://www.instagram.com/veni.vidi.vici.1729/" target="_blank" rel="noreferrer" className="text-sm text-muted hover:text-text-primary transition-colors">Instagram</a>
           <a href="https://github.com/ANAND-debug-bit" target="_blank" rel="noreferrer" className="text-sm text-muted hover:text-text-primary transition-colors">GitHub</a>
         </div>
 

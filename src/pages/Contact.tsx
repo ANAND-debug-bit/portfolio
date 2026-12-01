@@ -3,7 +3,7 @@ import { FaInstagram, FaTwitter, FaLinkedin, FaGithub } from 'react-icons/fa';
 import { ArrowUpRight } from 'lucide-react';
 
 const socials = [
-  { name: "Instagram", handle: "@v.a.j.r.a_07", url: "https://www.instagram.com/v.a.j.r.a_07/", icon: FaInstagram },
+  { name: "Instagram", handle: "@veni.vidi.vici.1729", url: "https://www.instagram.com/veni.vidi.vici.1729/", icon: FaInstagram },
   { name: "X (Twitter)", handle: "@ATHARV_ANAND_", url: "https://x.com/ATHARV_ANAND_", icon: FaTwitter },
   { name: "LinkedIn", handle: "Atharv Anand", url: "https://www.linkedin.com/in/atharv-anand/", icon: FaLinkedin },
   { name: "GitHub", handle: "ANAND-debug-bit", url: "https://github.com/ANAND-debug-bit", icon: FaGithub }
