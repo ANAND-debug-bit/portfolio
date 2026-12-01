@@ -2,14 +2,14 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { projects } from '../data/projects';
 
-const SITE_URL = 'https://aahishabbani.me';
+const SITE_URL = 'https://atharvanand.vercel.app';
 const SITE_NAME = 'Atharv Anand';
 const DEFAULT_IMAGE = `${SITE_URL}/black-hole.jpg`;
 const DEFAULT_TITLE = 'Atharv Anand';
 const DEFAULT_DESCRIPTION =
-  'Atharv Anand builds apps, websites, AI tools, and hardware projects. Explore projects like Om Daily, TapLock, and more.';
+  'Atharv Anand is a student in Delhi who builds apps, games, and learning tools. Explore Golden Ratio, Phys Lab, Vedic Calc, and more.';
 const DEFAULT_SOCIAL_DESCRIPTION =
-  'Apps, websites, AI tools, and hardware projects by Atharv Anand.';
+  'Apps, games, and learning tools by Atharv Anand, a student in Delhi.';
 
 type RouteMetadata = {
   title: string;
@@ -81,7 +81,7 @@ function routeMetadata(pathname: string): RouteMetadata {
       return {
         title: 'About Atharv Anand',
         description:
-          'Learn more about Atharv Anand and the apps, websites, AI tools, and creative technology projects he builds.',
+          'Atharv Anand is a first-year B.Tech student at Delhi Technological University who builds web tools and explores AI and machine learning.',
         socialTitle: 'About Atharv Anand',
         path,
       };
@@ -89,7 +89,7 @@ function routeMetadata(pathname: string): RouteMetadata {
       return {
         title: 'Projects | Atharv Anand',
         description:
-          'Explore apps, websites, AI tools, and technical projects by Atharv Anand, including Om Daily, TapLock, Khet, Medora, and more.',
+          'Projects by Atharv Anand, including Golden Ratio, Hackathon Simulator, Phys Lab, Vedic Calc, and Poke Pull.',
         socialTitle: 'Projects by Atharv Anand',
         path,
       };
@@ -97,7 +97,7 @@ function routeMetadata(pathname: string): RouteMetadata {
       return {
         title: 'Contact Atharv Anand',
         description:
-          'Contact Atharv Anand for projects, collaborations, app ideas, AI tools, and websites.',
+          'Contact Atharv Anand about projects, collaborations, and things to build.',
         socialTitle: 'Contact Atharv Anand',
         path,
       };

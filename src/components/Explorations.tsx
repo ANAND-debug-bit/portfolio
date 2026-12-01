@@ -170,7 +170,7 @@ export default function Explorations() {
         </h2>
         
         <p className="text-muted text-sm md:text-base text-center max-w-sm">
-          Photo's from places I’ve been, things I’ve seen, and memories that made it out of the camera roll.
+          Photos from places I’ve been, things I’ve seen, and memories that made it out of the camera roll.
         </p>
       </div>
 
